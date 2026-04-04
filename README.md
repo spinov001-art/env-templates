@@ -125,7 +125,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 ## Author
 
-**Alex Spinov** — [GitHub](https://github.com/Spinov001) | [Portfolio](https://spinov001-art.github.io)
+**Alex Spinov** — [GitHub](https://github.com/Spinov001) | [Portfolio](https://github.com/spinov001-art)
 
 ⭐ **Repo #200!** Star if useful!
 
